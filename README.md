@@ -1,6 +1,6 @@
 # Retail Profitability and Discount Analysis (Excel)
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Business problem
 The store has $2.30M in sales but only a 12.5% profit margin. This project finds where discounts and loss-making products reduce profit, and recommends what to change.
